@@ -8,14 +8,16 @@ let flowerFrame = 0;
 async function setup(){
   createCanvas(800, 500);
 
-  // loading my drawings
-  bees[0] = await loadImage("bee/bee0.PNG");
-  bees[1] = await loadImage("bee/bee1.PNG");
-  bees[2] = await loadImage("bee/bee2.PNG");
 
-  flowers[0] = await loadImage("flower/flower0.PNG");
-  flowers[1] = await loadImage("flower/flower1.PNG");
-  flowers[2] = await loadImage("flower/flower2.PNG");
+  // loading my drawings
+  bees[0] = await loadImage("bee0.PNG");
+  bees[1] = await loadImage("bee1.PNG");
+  bees[2] = await loadImage("bee2.PNG");
+
+  flowers[0] = await loadImage("flower0.PNG");
+  flowers[1] = await loadImage("flower1.PNG");
+  flowers[2] = await loadImage("flower2.PNG");
+
 
   imageMode(CENTER);
 }
